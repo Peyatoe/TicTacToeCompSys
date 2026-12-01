@@ -4,7 +4,6 @@
     msg:   .asciiz "Tic Tac Toe Game!\n"
     xmove: .asciiz "X"
     omove: .asciiz "O"
-    empty: .asciiz "-"
     board: .byte '-', '-', '-', '-', '-', '-', '-', '-', '-'
 
 .text
