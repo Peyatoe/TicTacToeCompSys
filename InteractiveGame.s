@@ -5,7 +5,7 @@
     xmove: .asciiz "X"
     omove: .asciiz "O"
     empty: .asciiz "-"
-    boardrow1: .asciiz "1 | 2 | 3\n"
+    board: .byte '-', '-', '-', '-', '-', '-', '-', '-', '-'
 
 .text
 .globl main
